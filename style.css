@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alharramm Quran Academy</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fff;
+      color: #222;
+      line-height: 1.6;
+    }
+    nav {
+      background: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 10%;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top:0;
+      z-index:1000;
+    }
+    nav .logo { font-size: 1.5rem; font-weight: bold; color: #0ea5e9; }
+    nav ul { list-style: none; display: flex; gap: 25px; }
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    nav ul li a:hover { color:#0ea5e9; }
+
+    header {
+      height: 700px;
+      background: url("https://i.postimg.cc/G2rzHLrX/fotor-creation-2025-09-22.jpg") center/cover no-repeat;
+      display:flex; justify-content:center; align-items:center;
+      text-align:center; color:white; position:relative;
+    }
+    header::after {
+      content:""; position:absolute; top:0; left:0; right:0; bottom:0;
+      background:rgba(0,0,0,0.6);
+    }
+    header .content { position:relative; z-index:2; }
+    header h1 { font-size:2.5rem; margin-bottom:1rem; }
+    header p { font-size:1.2rem; margin-bottom:2rem; }
+    .btn {
+      display:inline-block; padding:12px 25px; margin:0 10px;
+      border-radius:30px; font-weight:600; text-decoration:none;
+      transition:0.3s; color:white;
+    }
+    .btn-blue { background:#0ea5e9; }
+    .btn-blue:hover { background:#0284c7; }
+    .btn-green { background:#16a34a; }
+    .btn-green:hover { background:#15803d; }
+
+    section { padding:80px 10%; }
+    section h2 { font-size:2.2rem; text-align:center; margin-bottom:20px; color:#0ea5e9; }
+    section p { text-align:center; max-width:800px; margin:auto; }
+
+    /* Cards */
+    .grid {
+      display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px; margin-top:40px;
+    }
+    .card {
+      background:#f9f9f9; border-radius:10px; padding:30px;
+      text-align:center; box-shadow:0 3px 6px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+    .card:hover { transform:translateY(-5px); }
+    .card i { font-size:2rem; color:#0ea5e9; margin-bottom:15px; }
+
+    /* Stats */
+    .stats {
+      background:#f0f9ff;
+      display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+      text-align:center; padding:40px 10%;
+      gap:20px;
+    }
+    .stats h3 { font-size:2rem; color:#0ea5e9; }
+
+    /* Testimonials */
+    .testimonials .card {
+      background:#fff;
+      border:1px solid #eee;
+    }
+    .testimonials .name { font-weight:bold; color:#0ea5e9; margin-bottom:5px; }
+    .testimonials .role { font-size:0.9rem; color:#666; margin-bottom:10px; }
+
+    /* Contact */
+    form {
+      max-width:600px; margin:30px auto; display:flex; flex-direction:column; gap:15px;
+    }
+    input, textarea {
+      padding:12px; border:1px solid #ccc; border-radius:5px; font-size:1rem;
+    }
+    button {
+      padding:12px; border:none; border-radius:5px;
+      background:#0ea5e9; color:white; font-size:1rem; font-weight:bold;
+      cursor:pointer; transition:0.3s;
+    }
+    button:hover { background:#0284c7; }
+
+    footer {
+      background:#0f172a; color:#ccc; text-align:center; padding:30px;
+      margin-top:40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Alharramm Academy</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Banner -->
+  <header>
+    <div class="content">
+      <h1>📖 Learn Quran Online</h1>
+      <p>With Certified Huffaz & Scholars | Flexible Timing | Affordable Fees</p>
+      <a href="#courses" class="btn btn-blue">View Courses</a>
+      <a href="#contact" class="btn btn-green">Apply Now</a>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      We are a team of certified Quran teachers, passionate about delivering authentic Islamic education globally. 
+      Our academy specializes in Tajweed, Qirat, Hifz, and Maqamat. 
+      <br><br>
+      <strong>"We are here to teach Quran in the voices of world-famous Imams."</strong>
+    </p>
+  </section>
+
+  <!-- Courses -->
+  <section id="courses">
+    <h2>Our Courses</h2>
+    <div class="grid">
+      <div class="card"><i class="fa-solid fa-book-quran"></i><h3>Noorani Qaida</h3><p>Strong foundation with advanced Tajweed.</p></div>
+      <div class="card"><i class="fa-solid fa-moon"></i><h3>Hifz-ul-Quran</h3><p>Structured memorization programs.</p></div>
+      <div class="card"><i class="fa-solid fa-hands-praying"></i><h3>Duas & Prayers</h3><p>Daily supplications & Salah guidance.</p></div>
+      <div class="card"><i class="fa-solid fa-child"></i><h3>Islamic Stories</h3><p>Engaging stories for children.</p></div>
+      <div class="card"><i class="fa-solid fa-microphone"></i><h3>Qirat</h3><p>Learn beautiful recitation styles.</p></div>
+      <div class="card"><i class="fa-solid fa-music"></i><h3>Maqamat</h3><p>Master melodious Quran recitation.</p></div>
+    </div>
+  </section>
+
+  <!-- Banner Placeholder -->
+  <section>
+    <img src="https://via.placeholder.com/1920x700.png?text=Promotional+Banner" alt="Banner" style="width:100%; border-radius:10px;">
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="why">
+    <h2>Why Choose Us</h2>
+    <div class="grid">
+      <div class="card"><i class="fa-solid fa-clock"></i><h3>Flexible Schedule</h3><p>Classes at your convenient time.</p></div>
+      <div class="card"><i class="fa-solid fa-money-bill"></i><h3>Affordable Fees</h3><p>Packages for everyone.</p></div>
+      <div class="card"><i class="fa-solid fa-user-graduate"></i><h3>Certified Teachers</h3><p>Qualified Huffaz and Scholars.</p></div>
+      <div class="card"><i class="fa-solid fa-gift"></i><h3>Free Trial</h3><p>3 days of trial classes.</p></div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <div class="stats">
+    <div><h3>500+</h3><p>Students Taught</p></div>
+    <div><h3>15+</h3><p>Certified Teachers</p></div>
+    <div><h3>98%</h3><p>Success Rate</p></div>
+    <div><h3>24/7</h3><p>Support Available</p></div>
+  </div>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="testimonials">
+    <h2>What Our Students Say</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="name">Sarah Anderson</p>
+        <p class="role">Hifz Program Student</p>
+        <p>"The flexible schedule and patient teachers made my Hifz journey much easier. I'm grateful for their dedicated support and guidance."</p>
+      </div>
+      <div class="card">
+        <p class="name">Mohammed Rahman</p>
+        <p class="role">Tajweed Course Student</p>
+        <p>"The attention to detail in tajweed lessons and modern teaching methods made learning enjoyable and effective."</p>
+      </div>
+      <div class="card">
+        <p class="name">Aisha Hassan</p>
+        <p class="role">Qirat Student</p>
+        <p>"Learning different recitation styles has been an amazing journey. The teachers are highly skilled and supportive."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Banner Placeholder -->
+  <section>
+    <img src="https://via.placeholder.com/1920x700.png?text=Marketing+Banner" alt="Banner" style="width:100%; border-radius:10px;">
+  </section>
+/* ================= STUDENTS REVIEWS ================= */
+.reviews {
+  background: #f9fcff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.reviews h2 {
+  font-size: 2rem;
+  color: #0ea5e9;
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+
+.review-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.review-card {
+  background: white;
+  border: 2px solid #0ea5e9;
+  border-radius: 16px;
+  padding: 25px 20px;
+  max-width: 300px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(14,165,233,0.3);
+}
+
+.review-card .icon {
+  font-size: 2.5rem;
+  color: #0ea5e9;
+  margin-bottom: 15px;
+}
+
+.review-card p {
+  font-style: italic;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.review-card h3 {
+  color: #0ea5e9;
+  font-weight: 600;
+}
+
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact / Apply Now</h2>
+    <p>Reach out to us anytime via WhatsApp, Email, or the form below.</p>
+    <div class="grid">
+      <div class="card"><i class="fab fa-whatsapp"></i><h3>WhatsApp</h3><p><a href="https://wa.me/923095661492" style="color:#0ea5e9;">Message Us</a></p></div>
+      <div class="card"><i class="fa-solid fa-envelope"></i><h3>Email</h3><p><a href="mailto:hafizibrahim823@gmail.com" style="color:#0ea5e9;">Send Mail</a></p></div>
+    </div>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Alharramm Online Quran Academy – All Rights Reserved
+  </footer>
+
+</body>
+</html>
